@@ -31,19 +31,19 @@
       "notes": "4x lightweight SRVGGNetCompact (fp32). Verified in Clearcut CUDA & DirectML."
     },
     {
-      "name": "RealESR General WDN x4 v3 (PyTorch original)",
+      "name": "RealESR General WDN x4 v3",
       "category": "upscaler",
-      "fileName": "realesr-general-wdn-x4v3.pth",
-      "format": "pth",
-      "sizeBytes": 4885111,
-      "sizeMiB": 4.66,
-      "sha256": "1641f8c4464b9f097c9fdda5589273713f67cf59f3d909e0bd688f0cee269dca",
+      "fileName": "realesr-general-wdn-x4v3.onnx",
+      "format": "onnx",
+      "sizeBytes": 4868759,
+      "sizeMiB": 4.64,
+      "sha256": "5073c57599850fe59320473ab5e07a91ac7de3af916ef44d5eef2218c7d0b33a",
       "storage": "git",
-      "pathOrAsset": "upscaler model/realesr-general-wdn-x4v3.pth",
+      "pathOrAsset": "upscaler model/realesr-general-wdn-x4v3.onnx",
       "license": "BSD-3-Clause",
-      "author": "xinntao (Real-ESRGAN)",
-      "sourceUrl": "https://openmodeldb.info/models/4x-realesr-general-wdn-x4v3",
-      "notes": "Official PyTorch weights (no standalone pure WDN ONNX published upstream)."
+      "author": "xinntao (Real-ESRGAN) / ONNX: ricardo-manuel-22",
+      "sourceUrl": "https://huggingface.co/ricardo-manuel-22/editoria-models/blob/main/realesr-general-wdn-x4v3.onnx",
+      "notes": "4x lightweight SRVGGNetCompact denoising variant (fp32). Verified in Clearcut CUDA GPU (0.03s load, 0.30s infer 128x128)."
     },
     {
       "name": "RealESR General x4 v3 DN50 (WDN blend ONNX)",
